@@ -1,0 +1,53 @@
+# Whitebox Robotics
+
+## Company
+
+Whitebox Robotics (LLP "Whitebox Robotics", BIN: 250940024397) is a Kazakhstan-based company specializing in RPA (Robotic Process Automation) solutions and algorithmic trading systems. Located in Astana, Kazakhstan.
+
+Website: https://whitebox-robotics.kz/en
+
+## Contact
+
+- CEO: Olzhas Igsatov CFA
+- Phone: +7 701 797 0195
+- Email: olzhasigsatov@gmail.com
+- Address: Astana, Kazakhstan
+- Hours: Mon–Fri 09:00–19:00 GMT+5
+
+## Services
+
+TODO: translate — See Russian version at https://whitebox-robotics.kz/llms-full.txt
+
+1. Trading Robots
+2. Foreign Exchange Operations
+3. Telegram Bots and Notifications
+4. Documents and Data
+5. Reporting and Analytics
+6. Accounting and Document Management
+7. Sales and CRM
+8. Procurement and Supply
+9. HR and Administrative Processes
+10. System Integration
+
+## Projects
+
+1. AUTOTRADER — National Bank of Kazakhstan, KASE
+2. Freedom Bot — Freedom Bank, ITS market-making
+3. Algo Trading Bot — Proprietary, Kazakhstan and US equity markets
+
+## Training Programs
+
+1. CFA Exam Preparation
+2. Investment Valuation and Analysis
+3. Financial Modeling
+4. Financial Statement Analysis
+5. Economics, Banking and Financial Markets
+6. Risk Management
+7. Corporate Governance
+8. RPA and Process Automation with UiPath
+
+## Company Details
+
+- Name: LLP "Whitebox Robotics"
+- BIN: 250940024397
+- Address: Astana, Kazakhstan
