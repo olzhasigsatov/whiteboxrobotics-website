@@ -13,7 +13,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Whitebox Robotics — RPA и алгоритмическая автоматизация в Казахстане',
+    default: 'Whitebox Robotics — RPA и автоматизация в Казахстане',
     template: '%s | Whitebox Robotics',
   },
   description:
@@ -25,7 +25,18 @@ export const metadata: Metadata = {
     type: 'website',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
-  twitter: {
+  keywords: [
+  'Whitebox Robotics',
+  'RPA Казахстан',
+  'UiPath Казахстан',
+  'автоматизация',
+  'автоматизация казначейства',
+  'fintech',
+  'algorithmic trading',
+  'FX automation',
+  'финансовая автоматизация',
+],
+twitter: {
     card: 'summary_large_image',
   },
   robots: {
