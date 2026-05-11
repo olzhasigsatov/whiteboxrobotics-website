@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: '%s | Whitebox Robotics',
   },
  icons: {
-  icon: '/favicon.ico',
+  icon: '/favicon.ico.png',
 },
  description:
     'Whitebox Robotics разрабатывает RPA-решения и алгоритмические торговые системы для финансовых институтов и корпораций в Казахстане.',
