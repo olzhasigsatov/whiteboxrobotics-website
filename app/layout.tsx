@@ -16,7 +16,10 @@ export const metadata: Metadata = {
     default: 'Whitebox Robotics — RPA и автоматизация в Казахстане',
     template: '%s | Whitebox Robotics',
   },
-  description:
+ icons: {
+  icon: '/favicon.ico',
+},
+ description:
     'Whitebox Robotics разрабатывает RPA-решения и алгоритмические торговые системы для финансовых институтов и корпораций в Казахстане.',
   metadataBase: new URL('https://whitebox-robotics.kz'),
   openGraph: {
